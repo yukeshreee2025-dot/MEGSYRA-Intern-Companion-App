@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "MEGSYRA Intern Companion",
+    "slug": "megs-yra-intern-companion",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ]
+  }
+}
